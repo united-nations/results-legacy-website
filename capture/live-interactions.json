@@ -1,0 +1,2378 @@
+{
+  "checkedAt": "2026-12-13T15:03:02.597Z",
+  "results": {
+    "/ENG": [
+      {
+        "step": "initial",
+        "count": 838,
+        "figures": 1676,
+        "loaded": 434
+      },
+      {
+        "step": "filter Select Entity = Department for General Assembly and Conference Management",
+        "count": 16,
+        "options": 59,
+        "selected": "Department for General Assembly and Conference Management"
+      },
+      {
+        "step": "filter Select Entity = Department of Economic and Social Affairs",
+        "count": 36,
+        "options": 59,
+        "selected": "Department of Economic and Social Affairs"
+      },
+      {
+        "step": "filter Select Entity = Department of Global Communications",
+        "count": 12,
+        "options": 59,
+        "selected": "Department of Global Communications"
+      },
+      {
+        "step": "filter Select Entity = Department of Management Strategy, Policy and Compliance",
+        "count": 40,
+        "options": 59,
+        "selected": "Department of Management Strategy, Policy and Compliance"
+      },
+      {
+        "step": "filter Select Entity = Department of Operational Support",
+        "count": 28,
+        "options": 59,
+        "selected": "Department of Operational Support"
+      },
+      {
+        "step": "filter Select Entity = Department of Peace Operations",
+        "count": 16,
+        "options": 59,
+        "selected": "Department of Peace Operations"
+      },
+      {
+        "step": "filter Select Entity = Department of Political and Peacebuilding Affairs",
+        "count": 28,
+        "options": 59,
+        "selected": "Department of Political and Peacebuilding Affairs"
+      },
+      {
+        "step": "filter Select Entity = Department of Safety and Security",
+        "count": 12,
+        "options": 59,
+        "selected": "Department of Safety and Security"
+      },
+      {
+        "step": "filter Select Entity = Economic and Social Commission for Asia and the Pacific",
+        "count": 52,
+        "options": 59,
+        "selected": "Economic and Social Commission for Asia and the Pacific"
+      },
+      {
+        "step": "filter Select Entity = Economic and Social Commission for Western Asia",
+        "count": 24,
+        "options": 59,
+        "selected": "Economic and Social Commission for Western Asia"
+      },
+      {
+        "step": "filter Select Entity = Economic Commission for Africa",
+        "count": 52,
+        "options": 59,
+        "selected": "Economic Commission for Africa"
+      },
+      {
+        "step": "filter Select Entity = Economic Commission for Europe",
+        "count": 32,
+        "options": 59,
+        "selected": "Economic Commission for Europe"
+      },
+      {
+        "step": "filter Select Entity = Economic Commission for Latin America and the Caribbean",
+        "count": 52,
+        "options": 59,
+        "selected": "Economic Commission for Latin America and the Caribbean"
+      },
+      {
+        "step": "filter Select Entity = Ethics Office",
+        "count": 4,
+        "options": 59,
+        "selected": "Ethics Office"
+      },
+      {
+        "step": "filter Select Entity = Independent Investigative Mechanism for Myanmar",
+        "count": 4,
+        "options": 59,
+        "selected": "Independent Investigative Mechanism for Myanmar"
+      },
+      {
+        "step": "filter Select Entity = International Civil Service Commission",
+        "count": 4,
+        "options": 59,
+        "selected": "International Civil Service Commission"
+      },
+      {
+        "step": "filter Select Entity = International Court of Justice",
+        "count": 4,
+        "options": 59,
+        "selected": "International Court of Justice"
+      },
+      {
+        "step": "filter Select Entity = International Trade Centre",
+        "count": 4,
+        "options": 59,
+        "selected": "International Trade Centre"
+      },
+      {
+        "step": "filter Select Entity = International, Impartial and Independent Mechanism to Assist in the Investigation and Prosecution of Persons Responsible for the Most Serious Crimes under International Law Committed in the Syrian Arab Republic since March 2011",
+        "count": 4,
+        "options": 59,
+        "selected": "International, Impartial and Independent Mechanism to Assist in the Investigation and Prosecution of Persons Responsible for the Most Serious Crimes under International Law Committed in the Syrian Arab Republic since March 2011"
+      },
+      {
+        "step": "filter Select Entity = Joint Inspection Unit",
+        "count": 4,
+        "options": 59,
+        "selected": "Joint Inspection Unit"
+      },
+      {
+        "step": "filter Select Entity = Office for Digital and Emerging Technologies",
+        "count": 3,
+        "options": 59,
+        "selected": "Office for Digital and Emerging Technologies"
+      },
+      {
+        "step": "filter Select Entity = Office for Disarmament Affairs",
+        "count": 19,
+        "options": 59,
+        "selected": "Office for Disarmament Affairs"
+      },
+      {
+        "step": "filter Select Entity = Office for Outer Space Affairs",
+        "count": 4,
+        "options": 59,
+        "selected": "Office for Outer Space Affairs"
+      },
+      {
+        "step": "filter Select Entity = Office for the Coordination of Humanitarian Affairs",
+        "count": 16,
+        "options": 59,
+        "selected": "Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "step": "filter Select Entity = Office of Administration of Justice",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of Administration of Justice"
+      },
+      {
+        "step": "filter Select Entity = Office of Counter-Terrorism",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of Counter-Terrorism"
+      },
+      {
+        "step": "filter Select Entity = Office of Data Protection and Privacy",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of Data Protection and Privacy"
+      },
+      {
+        "step": "filter Select Entity = Office of Information and Communications Technology",
+        "count": 12,
+        "options": 59,
+        "selected": "Office of Information and Communications Technology"
+      },
+      {
+        "step": "filter Select Entity = Office of Internal Oversight Services",
+        "count": 12,
+        "options": 59,
+        "selected": "Office of Internal Oversight Services"
+      },
+      {
+        "step": "filter Select Entity = Office of Legal Affairs",
+        "count": 24,
+        "options": 59,
+        "selected": "Office of Legal Affairs"
+      },
+      {
+        "step": "filter Select Entity = Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States",
+        "count": 14,
+        "options": 59,
+        "selected": "Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States"
+      },
+      {
+        "step": "filter Select Entity = Office of the Special Adviser on Africa",
+        "count": 12,
+        "options": 59,
+        "selected": "Office of the Special Adviser on Africa"
+      },
+      {
+        "step": "filter Select Entity = Office of the Special Representative of the Secretary-General for Children and Armed Conflict",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of the Special Representative of the Secretary-General for Children and Armed Conflict"
+      },
+      {
+        "step": "filter Select Entity = Office of the Special Representative of the Secretary-General on Sexual Violence in Conflict",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of the Special Representative of the Secretary-General on Sexual Violence in Conflict"
+      },
+      {
+        "step": "filter Select Entity = Office of the Special Representative of the Secretary-General on Violence Against Children",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of the Special Representative of the Secretary-General on Violence Against Children"
+      },
+      {
+        "step": "filter Select Entity = Office of the United Nations High Commissioner for Human Rights",
+        "count": 26,
+        "options": 59,
+        "selected": "Office of the United Nations High Commissioner for Human Rights"
+      },
+      {
+        "step": "filter Select Entity = Office of the United Nations High Commissioner for Refugees",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of the United Nations High Commissioner for Refugees"
+      },
+      {
+        "step": "filter Select Entity = Office of the United Nations Ombudsman and Mediation Services",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of the United Nations Ombudsman and Mediation Services"
+      },
+      {
+        "step": "filter Select Entity = Office of the United Nations Special Coordinator for the Middle East Peace Process",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of the United Nations Special Coordinator for the Middle East Peace Process"
+      },
+      {
+        "step": "filter Select Entity = Office of the United Nations Special Coordinator on Improving the United Nations Response to Sexual Exploitation and Abuse",
+        "count": 4,
+        "options": 59,
+        "selected": "Office of the United Nations Special Coordinator on Improving the United Nations Response to Sexual Exploitation and Abuse"
+      },
+      {
+        "step": "filter Select Entity = Resident coordinator system",
+        "count": 4,
+        "options": 59,
+        "selected": "Resident coordinator system"
+      },
+      {
+        "step": "filter Select Entity = United Nations Alliance of Civilizations",
+        "count": 3,
+        "options": 59,
+        "selected": "United Nations Alliance of Civilizations"
+      },
+      {
+        "step": "filter Select Entity = United Nations Conference on Trade and Development",
+        "count": 20,
+        "options": 59,
+        "selected": "United Nations Conference on Trade and Development"
+      },
+      {
+        "step": "filter Select Entity = United Nations Entity for Gender Equality and the Empowerment of Women",
+        "count": 8,
+        "options": 59,
+        "selected": "United Nations Entity for Gender Equality and the Empowerment of Women"
+      },
+      {
+        "step": "filter Select Entity = United Nations Environment Programme",
+        "count": 28,
+        "options": 59,
+        "selected": "United Nations Environment Programme"
+      },
+      {
+        "step": "filter Select Entity = United Nations Human Settlements Programme",
+        "count": 16,
+        "options": 59,
+        "selected": "United Nations Human Settlements Programme"
+      },
+      {
+        "step": "filter Select Entity = United Nations Military Observer Group in India and Pakistan",
+        "count": 4,
+        "options": 59,
+        "selected": "United Nations Military Observer Group in India and Pakistan"
+      },
+      {
+        "step": "filter Select Entity = United Nations Office at Geneva",
+        "count": 20,
+        "options": 59,
+        "selected": "United Nations Office at Geneva"
+      },
+      {
+        "step": "filter Select Entity = United Nations Office at Nairobi",
+        "count": 16,
+        "options": 59,
+        "selected": "United Nations Office at Nairobi"
+      },
+      {
+        "step": "filter Select Entity = United Nations Office at Vienna",
+        "count": 16,
+        "options": 59,
+        "selected": "United Nations Office at Vienna"
+      },
+      {
+        "step": "filter Select Entity = United Nations Office for Disaster Risk Reduction",
+        "count": 4,
+        "options": 59,
+        "selected": "United Nations Office for Disaster Risk Reduction"
+      },
+      {
+        "step": "filter Select Entity = United Nations Office on Drugs and Crime",
+        "count": 40,
+        "options": 59,
+        "selected": "United Nations Office on Drugs and Crime"
+      },
+      {
+        "step": "filter Select Entity = United Nations Office to the African Union",
+        "count": 4,
+        "options": 59,
+        "selected": "United Nations Office to the African Union"
+      },
+      {
+        "step": "filter Select Entity = United Nations Register of Damage Caused by the Construction of the Wall in the Occupied Palestinian Territory",
+        "count": 4,
+        "options": 59,
+        "selected": "United Nations Register of Damage Caused by the Construction of the Wall in the Occupied Palestinian Territory"
+      },
+      {
+        "step": "filter Select Entity = United Nations Relief and Works Agency for Palestine Refugees in the Near East",
+        "count": 26,
+        "options": 59,
+        "selected": "United Nations Relief and Works Agency for Palestine Refugees in the Near East"
+      },
+      {
+        "step": "filter Select Entity = United Nations Sustainable Development Group System-wide Evaluation Office",
+        "count": 3,
+        "options": 59,
+        "selected": "United Nations Sustainable Development Group System-wide Evaluation Office"
+      },
+      {
+        "step": "filter Select Entity = United Nations System Chief Executives Board for Coordination",
+        "count": 4,
+        "options": 59,
+        "selected": "United Nations System Chief Executives Board for Coordination"
+      },
+      {
+        "step": "filter Select Entity = United Nations Truce Supervision Organization",
+        "count": 4,
+        "options": 59,
+        "selected": "United Nations Truce Supervision Organization"
+      },
+      {
+        "step": "filter Select Entity = United Nations Youth Office",
+        "count": 4,
+        "options": 59,
+        "selected": "United Nations Youth Office"
+      },
+      {
+        "step": "filter Select Priority = Promotion of human rights",
+        "count": 44,
+        "options": 9,
+        "selected": "Promotion of human rights"
+      },
+      {
+        "step": "filter Select Priority = Promotion of justice and international law",
+        "count": 32,
+        "options": 9,
+        "selected": "Promotion of justice and international law"
+      },
+      {
+        "step": "filter Select Priority = Enabling progress towards the eight priorities",
+        "count": 219,
+        "options": 9,
+        "selected": "Enabling progress towards the eight priorities"
+      },
+      {
+        "step": "filter Select Priority = Sustainable development",
+        "count": 295,
+        "options": 9,
+        "selected": "Sustainable development"
+      },
+      {
+        "step": "filter Select Priority = Maintenance of international peace and security",
+        "count": 71,
+        "options": 9,
+        "selected": "Maintenance of international peace and security"
+      },
+      {
+        "step": "filter Select Priority = Drug control, crime prevention and combating organized crime and international terrorism in all its forms and manifestations",
+        "count": 44,
+        "options": 9,
+        "selected": "Drug control, crime prevention and combating organized crime and international terrorism in all its forms and manifestations"
+      },
+      {
+        "step": "filter Select Priority = Disarmament",
+        "count": 19,
+        "options": 9,
+        "selected": "Disarmament"
+      },
+      {
+        "step": "filter Select Priority = Development of Africa",
+        "count": 64,
+        "options": 9,
+        "selected": "Development of Africa"
+      },
+      {
+        "step": "filter Select Priority = Effective coordination of humanitarian assistance efforts and support for refugees",
+        "count": 50,
+        "options": 9,
+        "selected": "Effective coordination of humanitarian assistance efforts and support for refugees"
+      },
+      {
+        "step": "filter Select Beneficiary = Youth",
+        "count": 38,
+        "options": 13,
+        "selected": "Youth"
+      },
+      {
+        "step": "filter Select Beneficiary = Refugees, minorities and other groups in vulnerable situations",
+        "count": 132,
+        "options": 13,
+        "selected": "Refugees, minorities and other groups in vulnerable situations"
+      },
+      {
+        "step": "filter Select Beneficiary = Women and girls",
+        "count": 41,
+        "options": 13,
+        "selected": "Women and girls"
+      },
+      {
+        "step": "filter Select Beneficiary = Public administration",
+        "count": 157,
+        "options": 13,
+        "selected": "Public administration"
+      },
+      {
+        "step": "filter Select Beneficiary = International community",
+        "count": 252,
+        "options": 13,
+        "selected": "International community"
+      },
+      {
+        "step": "filter Select Beneficiary = Private sector, including micro, small and medium-sized enterprises",
+        "count": 40,
+        "options": 13,
+        "selected": "Private sector, including micro, small and medium-sized enterprises"
+      },
+      {
+        "step": "filter Select Beneficiary = enabling",
+        "count": 190,
+        "options": 13,
+        "selected": "enabling"
+      },
+      {
+        "step": "filter Select Beneficiary = Climate and environment",
+        "count": 92,
+        "options": 13,
+        "selected": "Climate and environment"
+      },
+      {
+        "step": "filter Select Beneficiary = Member States in Asia and the Pacific",
+        "count": 57,
+        "options": 13,
+        "selected": "Member States in Asia and the Pacific"
+      },
+      {
+        "step": "filter Select Beneficiary = Member States in Africa",
+        "count": 77,
+        "options": 13,
+        "selected": "Member States in Africa"
+      },
+      {
+        "step": "filter Select Beneficiary = Member States in Latin America and the Caribbean",
+        "count": 54,
+        "options": 13,
+        "selected": "Member States in Latin America and the Caribbean"
+      },
+      {
+        "step": "filter Select Beneficiary = LDCs, LLDCs, SIDS and other developing countries",
+        "count": 35,
+        "options": 13,
+        "selected": "LDCs, LLDCs, SIDS and other developing countries"
+      },
+      {
+        "step": "filter Select Beneficiary = Member States in Europe, Central Asia and Western Asia",
+        "count": 56,
+        "options": 13,
+        "selected": "Member States in Europe, Central Asia and Western Asia"
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination",
+        "count": 49,
+        "options": 36,
+        "selected": "Overall policymaking, direction and coordination"
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office of the Special Representative of the Secretary-General for Children and Armed Conflict",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office of the Special Representative of the Secretary-General on Sexual Violence in Conflict",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office of the Special Representative of the Secretary-General on Violence against Children",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office of the United Nations Special Coordinator on Improving the United Nations Response to Sexual Exploitation and Abuse",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office of the United Nations Ombudsman and Mediation Services",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office of Administration of Justice",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Ethics Office",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Resident coordinator system",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = United Nations Youth Office",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office of Data Protection and Privacy",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = Office for Digital and Emerging Technologies",
+        "count": 3,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = United Nations Alliance of Civilizations",
+        "count": 3,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 1. Overall policymaking, direction and coordination / Select Subprogramme = United Nations Sustainable Development Group System-wide Evaluation Office",
+        "count": 3,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 2. General Assembly and Economic and Social Council affairs and conference management",
+        "count": 16,
+        "options": 36,
+        "selected": "General Assembly and Economic and Social Council affairs and conference management"
+      },
+      {
+        "step": "filter Select Budget Section = 2. General Assembly and Economic and Social Council affairs and conference management / Select Subprogramme = General Assembly and Economic and Social Council affairs",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 2. General Assembly and Economic and Social Council affairs and conference management / Select Subprogramme = Planning and coordination of conference services",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 2. General Assembly and Economic and Social Council affairs and conference management / Select Subprogramme = Documentation services",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 2. General Assembly and Economic and Social Council affairs and conference management / Select Subprogramme = Meetings and publishing services",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs",
+        "count": 44,
+        "options": 36,
+        "selected": "Political affairs"
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Prevention, management and resolution of conflicts",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Electoral assistance",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Security Council affairs",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Decolonization",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Question of Palestine",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Peacebuilding Support Office",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Cooperation between the United Nations and the League of Arab States",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Office of the United Nations Special Coordinator for the Middle East Peace Process",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = United Nations Register of Damage Caused by the Construction of the Wall in the Occupied Palestinian Territory",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = United Nations Office to the African Union",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 3. Political affairs / Select Subprogramme = Office of Counter-Terrorism",
+        "count": 4,
+        "options": 11
+      },
+      {
+        "step": "filter Select Budget Section = 4. Disarmament",
+        "count": 19,
+        "options": 36,
+        "selected": "Disarmament"
+      },
+      {
+        "step": "filter Select Budget Section = 4. Disarmament / Select Subprogramme = Multilateral negotiations and deliberations on disarmament and arms limitation",
+        "count": 5,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 4. Disarmament / Select Subprogramme = Weapons of mass destruction",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 4. Disarmament / Select Subprogramme = Conventional arms",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 4. Disarmament / Select Subprogramme = Regional disarmament, capacity-building and outreach",
+        "count": 2,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 4. Disarmament / Select Subprogramme = Information and outreach",
+        "count": 2,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 4. Disarmament / Select Subprogramme = Regional disarmament",
+        "count": 2,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 5. Peacekeeping operations",
+        "count": 24,
+        "options": 36,
+        "selected": "Peacekeeping operations"
+      },
+      {
+        "step": "filter Select Budget Section = 5. Peacekeeping operations / Select Subprogramme = Operations",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 5. Peacekeeping operations / Select Subprogramme = Military",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 5. Peacekeeping operations / Select Subprogramme = Rule of law and security institutions",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 5. Peacekeeping operations / Select Subprogramme = Policy, evaluation and training",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 5. Peacekeeping operations / Select Subprogramme = United Nations Truce Supervision Organization",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 5. Peacekeeping operations / Select Subprogramme = United Nations Military Observer Group in India and Pakistan",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 6. Peaceful uses of outer space",
+        "count": 4,
+        "options": 36,
+        "selected": "Peaceful uses of outer space"
+      },
+      {
+        "step": "filter Select Budget Section = 6. Peaceful uses of outer space / Select Subprogramme = Peaceful uses of outer space",
+        "count": 4,
+        "options": 1
+      },
+      {
+        "step": "filter Select Budget Section = 7. International Court of Justice",
+        "count": 4,
+        "options": 36,
+        "selected": "International Court of Justice"
+      },
+      {
+        "step": "filter Select Budget Section = 7. International Court of Justice / Select Subprogramme = Registry",
+        "count": 4,
+        "options": 1
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs",
+        "count": 32,
+        "options": 36,
+        "selected": "Legal affairs"
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = Provision of legal services to the United Nations system as a whole",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = General legal services provided to United Nations organs and programmes",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = Progressive development and codification of international law",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = Law of the sea and ocean affairs",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = Progressive harmonization, modernization and unification of the law of international trade",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = Custody, registration and publication of treaties",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = Independent Investigative Mechanism for Myanmar",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 8. Legal affairs / Select Subprogramme = International, Impartial and Independent Mechanism to Assist in the Investigation and Prosecution of Persons Responsible for the Most Serious Crimes under International Law Committed in the Syrian Arab Republic since March 2011",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs",
+        "count": 36,
+        "options": 36,
+        "selected": "Economic and social affairs"
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Intergovernmental support and coordination for sustainable development",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Inclusive social development",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Sustainable development",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Statistics",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Population",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Economic analysis and policy",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Institutions and digital transformation",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Sustainable forest management",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 9. Economic and social affairs / Select Subprogramme = Financing for sustainable development",
+        "count": 4,
+        "options": 9
+      },
+      {
+        "step": "filter Select Budget Section = 10. Least developed countries, landlocked developing countries and small island developing States",
+        "count": 14,
+        "options": 36,
+        "selected": "Least developed countries, landlocked developing countries and small island developing States"
+      },
+      {
+        "step": "filter Select Budget Section = 10. Least developed countries, landlocked developing countries and small island developing States / Select Subprogramme = Least developed countries",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 10. Least developed countries, landlocked developing countries and small island developing States / Select Subprogramme = Landlocked developing countries",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 10. Least developed countries, landlocked developing countries and small island developing States / Select Subprogramme = Small island developing States",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 10. Least developed countries, landlocked developing countries and small island developing States / Select Subprogramme = Advocacy, outreach and analysis",
+        "count": 2,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 11. United Nations system support for the African Union’s Agenda 2063: The Africa We Want",
+        "count": 12,
+        "options": 36,
+        "selected": "United Nations system support for the African Union’s Agenda 2063: The Africa We Want"
+      },
+      {
+        "step": "filter Select Budget Section = 11. United Nations system support for the African Union’s Agenda 2063: The Africa We Want / Select Subprogramme = Data and knowledge management for evidence-based policies and advocacy in support of Agenda 2063",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 11. United Nations system support for the African Union’s Agenda 2063: The Africa We Want / Select Subprogramme = Regional coordination of United Nations support for the integrated implementation of the 2030 Agenda for Sustainable Development and Agenda 2063",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 11. United Nations system support for the African Union’s Agenda 2063: The Africa We Want / Select Subprogramme = Public information and awareness activities in support of Agenda 2063",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 12. Trade and development",
+        "count": 20,
+        "options": 36,
+        "selected": "Trade and development"
+      },
+      {
+        "step": "filter Select Budget Section = 12. Trade and development / Select Subprogramme = Globalization, interdependence and development",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 12. Trade and development / Select Subprogramme = Investment and enterprise",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 12. Trade and development / Select Subprogramme = International trade and commodities",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 12. Trade and development / Select Subprogramme = Technology and logistics",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 12. Trade and development / Select Subprogramme = Africa, least developed countries and special programmes",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 13. International Trade Centre",
+        "count": 4,
+        "options": 36,
+        "selected": "International Trade Centre"
+      },
+      {
+        "step": "filter Select Budget Section = 13. International Trade Centre / Select Subprogramme = Operational aspects of trade promotion and export development",
+        "count": 4,
+        "options": 1
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment",
+        "count": 28,
+        "options": 36,
+        "selected": "Environment"
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment / Select Subprogramme = Climate action",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment / Select Subprogramme = Digital transformations in supporting environmental action",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment / Select Subprogramme = Nature action",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment / Select Subprogramme = Environmental governance",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment / Select Subprogramme = Chemicals and pollution action",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment / Select Subprogramme = Finance and economic transformations",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 14. Environment / Select Subprogramme = Science policy",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 15. Human settlements",
+        "count": 16,
+        "options": 36,
+        "selected": "Human settlements"
+      },
+      {
+        "step": "filter Select Budget Section = 15. Human settlements / Select Subprogramme = Housing, land, basic services and urban environment",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 15. Human settlements / Select Subprogramme = Planning, finance policy, localization and governance",
+        "count": 3,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 15. Human settlements / Select Subprogramme = Knowledge, data, digitalization and capacity development",
+        "count": 3,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 15. Human settlements / Select Subprogramme = Partnerships, coalitions, advocacy and communication",
+        "count": 2,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 15. Human settlements / Select Subprogramme = Strengthened climate action and improved urban environment",
+        "count": 2,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 15. Human settlements / Select Subprogramme = Effective urban crisis prevention and response",
+        "count": 2,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice",
+        "count": 40,
+        "options": 36,
+        "selected": "International drug control, crime and terrorism prevention and criminal justice"
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Countering transnational organized crime",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = A comprehensive and balanced approach to counter the world drug problem",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Countering corruption",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Terrorism prevention",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Justice",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Research, trend analysis and forensics",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Policy support",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Technical cooperation and field support",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Provision of secretariat services and substantive support to the Commission on Narcotic Drugs, the Commission on Crime Prevention and Criminal Justice and the United Nations Congress on Crime Prevention and Criminal Justice",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 16. International drug control, crime and terrorism prevention and criminal justice / Select Subprogramme = Provision of secretariat services and substantive support to the International Narcotics Control Board",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 17. UN-Women",
+        "count": 8,
+        "options": 36,
+        "selected": "UN-Women"
+      },
+      {
+        "step": "filter Select Budget Section = 17. UN-Women / Select Subprogramme = Intergovernmental support, coordination and strategic partnerships",
+        "count": 4,
+        "options": 2
+      },
+      {
+        "step": "filter Select Budget Section = 17. UN-Women / Select Subprogramme = Policy and programme activities",
+        "count": 4,
+        "options": 2
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa",
+        "count": 52,
+        "options": 36,
+        "selected": "Economic and social development in Africa"
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Macroeconomic policy, finance and governance",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Regional integration and trade",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Technology, innovation, connectivity and infrastructure development",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Data and statistics",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Climate change, food security and natural resources",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Economic empowerment of women and youth",
+        "count": 0,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Subregional activities for development: Subregional activities in North Africa",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Subregional activities for development: Subregional activities in West Africa",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Subregional activities for development: Subregional activities in Central Africa",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Subregional activities for development: Subregional activities in East Africa",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Subregional activities for development: Subregional activities in Southern Africa",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Economic development and planning",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 18. Economic and social development in Africa / Select Subprogramme = Poverty and socioeconomic policy",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific",
+        "count": 52,
+        "options": 36,
+        "selected": "Economic and social development in Asia and the Pacific"
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Macroeconomic policy, poverty reduction and financing for development",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Trade, investment and innovation",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Transport",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Environment and development and disaster risk reduction and management",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Information and communications technology and space applications",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Social development",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Statistics",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Subregional activities for development: Subregional activities for development in the Pacific",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Subregional activities for development: Subregional activities for development in East and North-East Asia",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Subregional activities for development: Subregional activities for development in North and Central Asia",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Subregional activities for development: Subregional activities for development in South and South-West Asia",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Subregional activities for development: Subregional activities for development in South-East Asia",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 19. Economic and social development in Asia and the Pacific / Select Subprogramme = Energy",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe",
+        "count": 32,
+        "options": 36,
+        "selected": "Economic development in Europe"
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Environment",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Transport",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Statistics",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Economic cooperation and integration",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Sustainable energy",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Trade",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Forests and the forest industry",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 20. Economic development in Europe / Select Subprogramme = Housing, land management and population",
+        "count": 4,
+        "options": 8
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean",
+        "count": 52,
+        "options": 36,
+        "selected": "Economic and social development in Latin America and the Caribbean"
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = International trade, integration and infrastructure",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Production and innovation",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Macroeconomic policies and growth",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Social development and equality",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Gender equality and women's autonomy",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Population and development",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Sustainable development and human settlements",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Natural resources",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Planning and public management for development",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Statistics",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Subregional activities in Central America, Cuba, the Dominican Republic, Haiti and Mexico",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Subregional activities in the Caribbean",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 21. Economic and social development in Latin America and the Caribbean / Select Subprogramme = Support for regional and subregional integration and cooperation processes and organizations",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Select Budget Section = 22. Economic and social development in Western Asia",
+        "count": 24,
+        "options": 36,
+        "selected": "Economic and social development in Western Asia"
+      },
+      {
+        "step": "filter Select Budget Section = 22. Economic and social development in Western Asia / Select Subprogramme = Climate change and natural resource sustainability",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 22. Economic and social development in Western Asia / Select Subprogramme = Gender justice, population and inclusive development",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 22. Economic and social development in Western Asia / Select Subprogramme = Shared economic prosperity",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 22. Economic and social development in Western Asia / Select Subprogramme = Statistics, the information society and technology",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 22. Economic and social development in Western Asia / Select Subprogramme = 2030 Agenda and SDG coordination",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 22. Economic and social development in Western Asia / Select Subprogramme = Governance and conflict prevention",
+        "count": 4,
+        "options": 6
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights",
+        "count": 26,
+        "options": 36,
+        "selected": "Human rights"
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights / Select Subprogramme = Human rights mainstreaming, right to development, and research: Human rights mainstreaming",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights / Select Subprogramme = Human rights mainstreaming, right to development, and research: Right to development",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights / Select Subprogramme = Human rights mainstreaming, right to development, and research: Research and analysis",
+        "count": 0,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights / Select Subprogramme = Supporting human rights treaty bodies",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights / Select Subprogramme = Advisory services, technical cooperation and field activities",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights / Select Subprogramme = Supporting the Human Rights Council, its subsidiary bodies",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 24. Human rights / Select Subprogramme = Office of the Victims' Rights Advocate",
+        "count": 0,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 25. International protection, durable solutions and assistance to refugees",
+        "count": 4,
+        "options": 36,
+        "selected": "International protection, durable solutions and assistance to refugees"
+      },
+      {
+        "step": "filter Select Budget Section = 25. International protection, durable solutions and assistance to refugees / Select Subprogramme = International protection, durable solutions and assistance to refugees",
+        "count": 4,
+        "options": 1
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees",
+        "count": 26,
+        "options": 36,
+        "selected": "Palestine refugees"
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees / Select Subprogramme = Palestine refugees are protected through the realization of their rights under international law",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees / Select Subprogramme = Palestine refugees have universal access to quality primary healthcare and targeted access to secondary and tertiary care, leading to improved health",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees / Select Subprogramme = Palestine refugees have access to inclusive and equitable quality education",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees / Select Subprogramme = Palestine refugees have sustained and, where feasible, strengthened opportunities for decent work and income generation through skills, enterprise support and fair access to labour markets",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees / Select Subprogramme = Palestine refugees have access to basic and public service infrastructure in safe and sustainable camp environments that protect their health and dignity",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees / Select Subprogramme = The most vulnerable Palestine refugees receive more impactful, better-targeted social assistance",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 26. Palestine refugees / Select Subprogramme = Palestine refugees are accurately registered and their status is securely maintained",
+        "count": 2,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 27. Humanitarian assistance",
+        "count": 20,
+        "options": 36,
+        "selected": "Humanitarian assistance"
+      },
+      {
+        "step": "filter Select Budget Section = 27. Humanitarian assistance / Select Subprogramme = Policy and analysis",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 27. Humanitarian assistance / Select Subprogramme = Coordination of humanitarian action and emergency response",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 27. Humanitarian assistance / Select Subprogramme = Emergency support services",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 27. Humanitarian assistance / Select Subprogramme = Humanitarian emergency information and advocacy",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 27. Humanitarian assistance / Select Subprogramme = United Nations Office for Disaster Risk Reduction",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 28. Global communications",
+        "count": 12,
+        "options": 36,
+        "selected": "Global communications"
+      },
+      {
+        "step": "filter Select Budget Section = 28. Global communications / Select Subprogramme = Campaigns and country operations services",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 28. Global communications / Select Subprogramme = News services",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 28. Global communications / Select Subprogramme = Outreach and knowledge services",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance",
+        "count": 40,
+        "options": 36,
+        "selected": "Department of Management Strategy, Policy and Compliance"
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Enterprise resource planning solution, services to the Fifth Committee of the General Assembly and to the Committee for Programme and Coordination, and management advisory services: Enterprise resource planning solution",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Enterprise resource planning solution, services to the Fifth Committee of the General Assembly and to the Committee for Programme and Coordination, and management advisory services: Services to the Fifth Committee of the General Assembly and to the Committee for Programme and Coordination",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Enterprise resource planning solution, services to the Fifth Committee of the General Assembly and to the Committee for Programme and Coordination, and management advisory services: Management advisory services",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Programme planning, finance and budget: Finance",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Programme planning, finance and budget: Field operations",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Programme planning, finance and budget: Programme planning and budgeting",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Human resources: Global strategy and policy",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Human resources: Administrative law",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Business transformation and accountability",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29A. Department of Management Strategy, Policy and Compliance / Select Subprogramme = Addressing racism in the workplace",
+        "count": 4,
+        "options": 10
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support",
+        "count": 28,
+        "options": 36,
+        "selected": "Department of Operational Support"
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support / Select Subprogramme = Support operations: Human resources support",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support / Select Subprogramme = Support operations: Capacity development and operational training",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support / Select Subprogramme = Support operations: Healthcare management and occupational safety and health",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support / Select Subprogramme = Supply chain management: Integrated supply chain management",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support / Select Subprogramme = Supply chain management: Uniformed capabilities support",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support / Select Subprogramme = Special activities",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 29B. Department of Operational Support / Select Subprogramme = Administration, New York",
+        "count": 4,
+        "options": 7
+      },
+      {
+        "step": "filter Select Budget Section = 29C. Office of Information and Communications Technology",
+        "count": 12,
+        "options": 36,
+        "selected": "Office of Information and Communications Technology"
+      },
+      {
+        "step": "filter Select Budget Section = 29C. Office of Information and Communications Technology / Select Subprogramme = Strategy and technology innovation",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 29C. Office of Information and Communications Technology / Select Subprogramme = Operations support",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 29C. Office of Information and Communications Technology / Select Subprogramme = Enterprise solutions",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 29D. Administration, Nairobi",
+        "count": 16,
+        "options": 36,
+        "selected": "Administration, Nairobi"
+      },
+      {
+        "step": "filter Select Budget Section = 29D. Administration, Nairobi / Select Subprogramme = Programme planning, finance and budget",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 29D. Administration, Nairobi / Select Subprogramme = Human resources management",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 29D. Administration, Nairobi / Select Subprogramme = Support services",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 29D. Administration, Nairobi / Select Subprogramme = Information and communications technology operations",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 29E. Administration, Geneva",
+        "count": 20,
+        "options": 36,
+        "selected": "Administration, Geneva"
+      },
+      {
+        "step": "filter Select Budget Section = 29E. Administration, Geneva / Select Subprogramme = Programme planning, finance and budget",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 29E. Administration, Geneva / Select Subprogramme = Human resources management",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 29E. Administration, Geneva / Select Subprogramme = Support services",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 29E. Administration, Geneva / Select Subprogramme = Information and communications technology operations",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 29E. Administration, Geneva / Select Subprogramme = Library services",
+        "count": 4,
+        "options": 5
+      },
+      {
+        "step": "filter Select Budget Section = 29F. Administration, Vienna",
+        "count": 16,
+        "options": 36,
+        "selected": "Administration, Vienna"
+      },
+      {
+        "step": "filter Select Budget Section = 29F. Administration, Vienna / Select Subprogramme = Programme planning, finance and budget",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 29F. Administration, Vienna / Select Subprogramme = Human resources management",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 29F. Administration, Vienna / Select Subprogramme = Support services",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 29F. Administration, Vienna / Select Subprogramme = Information and communications technology operations",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "filter Select Budget Section = 30. Internal oversight",
+        "count": 12,
+        "options": 36,
+        "selected": "Internal oversight"
+      },
+      {
+        "step": "filter Select Budget Section = 30. Internal oversight / Select Subprogramme = Internal audit",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 30. Internal oversight / Select Subprogramme = Inspection and evaluation",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 30. Internal oversight / Select Subprogramme = Investigations",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 31. Jointly financed administrative activities",
+        "count": 12,
+        "options": 36,
+        "selected": "Jointly financed administrative activities"
+      },
+      {
+        "step": "filter Select Budget Section = 31. Jointly financed administrative activities / Select Subprogramme = International Civil Service Commission",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 31. Jointly financed administrative activities / Select Subprogramme = Joint Inspection",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 31. Jointly financed administrative activities / Select Subprogramme = United Nations System Chief Executives Board for Coordination",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 34. Safety and security",
+        "count": 12,
+        "options": 36,
+        "selected": "Safety and security"
+      },
+      {
+        "step": "filter Select Budget Section = 34. Safety and security / Select Subprogramme = Security and safety services",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 34. Safety and security / Select Subprogramme = Field operations",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "filter Select Budget Section = 34. Safety and security / Select Subprogramme = Partnerships and specialized services",
+        "count": 4,
+        "options": 3
+      },
+      {
+        "step": "year toggle 1 off",
+        "count": 618
+      },
+      {
+        "step": "year toggle 1 on",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 off",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 on",
+        "count": 838
+      },
+      {
+        "step": "result category = Strengthened multilateralism",
+        "count": 12,
+        "suggestions": 36
+      },
+      {
+        "step": "map zoom in",
+        "count": 838,
+        "scale": 2
+      },
+      {
+        "step": "map zoom out",
+        "count": 838,
+        "scale": 1
+      },
+      {
+        "step": "map click on largest country 1",
+        "count": 466
+      },
+      {
+        "step": "map click on largest country 2",
+        "count": 466
+      },
+      {
+        "step": "map click on largest country 3",
+        "count": 428
+      }
+    ],
+    "/FRE": [
+      {
+        "step": "initial",
+        "count": 838,
+        "figures": 1676,
+        "loaded": 242
+      },
+      {
+        "step": "filter Sélectionnez une entité = Alliance des civilisations de l’Organisation des Nations Unies",
+        "count": 3,
+        "options": 59,
+        "selected": "Alliance des civilisations de l’Organisation des Nations Unies"
+      },
+      {
+        "step": "filter Sélectionnez une entité = Bureau de l’administration de la justice",
+        "count": 4,
+        "options": 59,
+        "selected": "Bureau de l’administration de la justice"
+      },
+      {
+        "step": "filter Sélectionnez une priorité = Promotion des droits humains",
+        "count": 44,
+        "options": 9,
+        "selected": "Promotion des droits humains"
+      },
+      {
+        "step": "filter Sélectionnez une priorité = Promotion de la justice et du droit international",
+        "count": 32,
+        "options": 9,
+        "selected": "Promotion de la justice et du droit international"
+      },
+      {
+        "step": "filter Sélectionnez une catégorie de bénéficiaire = Jeunes",
+        "count": 38,
+        "options": 13,
+        "selected": "Jeunes"
+      },
+      {
+        "step": "filter Sélectionnez une catégorie de bénéficiaire = Réfugiés, minorités et autres groupes vulnérables",
+        "count": 132,
+        "options": 13,
+        "selected": "Réfugiés, minorités et autres groupes vulnérables"
+      },
+      {
+        "step": "filter Sélectionnez un chapitre du budget = 1: Politiques, direction et coordination d’ensemble",
+        "count": 49,
+        "options": 36,
+        "selected": "Politiques, direction et coordination d’ensemble"
+      },
+      {
+        "step": "filter Sélectionnez un chapitre du budget = 1: Politiques, direction et coordination d’ensemble / Sélectionnez un sous-programme = Bureau de la Représentante spéciale du Secrétaire général pour la question des enfants et des conflits armés",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Sélectionnez un chapitre du budget = 2: Affaires de l’Assemblée générale et du Conseil économique et social et gestion des conférences",
+        "count": 16,
+        "options": 36,
+        "selected": "Affaires de l’Assemblée générale et du Conseil économique et social et gestion des conférences"
+      },
+      {
+        "step": "filter Sélectionnez un chapitre du budget = 2: Affaires de l’Assemblée générale et du Conseil économique et social et gestion des conférences / Sélectionnez un sous-programme = Affaires de l’Assemblée générale et du Conseil économique et social",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "year toggle 1 off",
+        "count": 618
+      },
+      {
+        "step": "year toggle 1 on",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 off",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 on",
+        "count": 838
+      },
+      {
+        "step": "result category = Renforcement du multilatéralisme",
+        "count": 12,
+        "suggestions": 36
+      },
+      {
+        "step": "map zoom in",
+        "count": 838,
+        "scale": 2
+      },
+      {
+        "step": "map zoom out",
+        "count": 838,
+        "scale": 1
+      },
+      {
+        "step": "map click on largest country 1",
+        "count": 466
+      },
+      {
+        "step": "map click on largest country 2",
+        "count": 428
+      },
+      {
+        "step": "map click on largest country 3",
+        "count": 457
+      }
+    ],
+    "/ESP": [
+      {
+        "step": "initial",
+        "count": 838,
+        "figures": 1676,
+        "loaded": 314
+      },
+      {
+        "step": "filter Elegir Entidad = Alianza de Civilizaciones de las Naciones Unidas",
+        "count": 3,
+        "options": 59,
+        "selected": "Alianza de Civilizaciones de las Naciones Unidas"
+      },
+      {
+        "step": "filter Elegir Entidad = Centro de Comercio Internacional",
+        "count": 4,
+        "options": 59,
+        "selected": "Centro de Comercio Internacional"
+      },
+      {
+        "step": "filter Elegir Prioridad = Promoción de los derechos humanos",
+        "count": 44,
+        "options": 9,
+        "selected": "Promoción de los derechos humanos"
+      },
+      {
+        "step": "filter Elegir Prioridad = Promoción de la justicia y el derecho internacional",
+        "count": 32,
+        "options": 9,
+        "selected": "Promoción de la justicia y el derecho internacional"
+      },
+      {
+        "step": "filter Elegir Beneficiario = Jóvenes",
+        "count": 38,
+        "options": 12,
+        "selected": "Jóvenes"
+      },
+      {
+        "step": "filter Elegir Beneficiario = Refugiados, minorías y otros grupos en situación de vulnerabilidad",
+        "count": 132,
+        "options": 12,
+        "selected": "Refugiados, minorías y otros grupos en situación de vulnerabilidad"
+      },
+      {
+        "step": "filter Elegir sección del presupuesto = 1: Determinación de políticas, dirección y coordinación generales",
+        "count": 49,
+        "options": 36,
+        "selected": "Determinación de políticas, dirección y coordinación generales"
+      },
+      {
+        "step": "filter Elegir sección del presupuesto = 1: Determinación de políticas, dirección y coordinación generales / Elegir subprograma = Oficina de la Representante Especial del Secretario General para la Cuestión de los Niños y los Conflictos Armados",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Elegir sección del presupuesto = 2: Asuntos de la Asamblea General y del Consejo Económico y Social y gestión de conferencias",
+        "count": 16,
+        "options": 36,
+        "selected": "Asuntos de la Asamblea General y del Consejo Económico y Social y gestión de conferencias"
+      },
+      {
+        "step": "filter Elegir sección del presupuesto = 2: Asuntos de la Asamblea General y del Consejo Económico y Social y gestión de conferencias / Elegir subprograma = Asuntos de la Asamblea General y del Consejo Económico y Social",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "year toggle 1 off",
+        "count": 618
+      },
+      {
+        "step": "year toggle 1 on",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 off",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 on",
+        "count": 838
+      },
+      {
+        "step": "result category = Fortalecimiento del multilateralismo",
+        "count": 12,
+        "suggestions": 36
+      },
+      {
+        "step": "map zoom in",
+        "count": 838,
+        "scale": 2
+      },
+      {
+        "step": "map zoom out",
+        "count": 838,
+        "scale": 1
+      },
+      {
+        "step": "map click on largest country 1",
+        "count": 466
+      },
+      {
+        "step": "map click on largest country 2",
+        "count": 428
+      },
+      {
+        "step": "map click on largest country 3",
+        "count": 457
+      }
+    ],
+    "/RUS": [
+      {
+        "step": "initial",
+        "count": 838,
+        "figures": 1676,
+        "loaded": 222
+      },
+      {
+        "step": "filter Выбрать юридическое лицо = Альянс цивилизаций Организации Объединенных Наций",
+        "count": 3,
+        "options": 59,
+        "selected": "Альянс цивилизаций Организации Объединенных Наций"
+      },
+      {
+        "step": "filter Выбрать юридическое лицо = Ближневосточное агентство Организации Объединённых Наций для помощи палестинским беженцам и организации работ",
+        "count": 26,
+        "options": 59,
+        "selected": "Ближневосточное агентство Организации Объединённых Наций для помощи палестинским беженцам и организации работ"
+      },
+      {
+        "step": "filter Выбрать приоритет = Поощрение прав человека",
+        "count": 44,
+        "options": 9,
+        "selected": "Поощрение прав человека"
+      },
+      {
+        "step": "filter Выбрать приоритет = Содействие правосудию и развитию международного права",
+        "count": 32,
+        "options": 9,
+        "selected": "Содействие правосудию и развитию международного права"
+      },
+      {
+        "step": "filter Выбрать бенефициара = Молодежь",
+        "count": 38,
+        "options": 12,
+        "selected": "Молодежь"
+      },
+      {
+        "step": "filter Выбрать бенефициара = Беженцы, меньшин-ства и другие группы, находящиеся в уязви-мом положении",
+        "count": 132,
+        "options": 12,
+        "selected": "Беженцы, меньшин-ства и другие группы, находящиеся в уязви-мом положении"
+      },
+      {
+        "step": "filter Выберите раздел бюджета = 1: Общее формирование политики, руководство и координация",
+        "count": 49,
+        "options": 36,
+        "selected": "Общее формирование политики, руководство и координация"
+      },
+      {
+        "step": "filter Выберите раздел бюджета = 1: Общее формирование политики, руководство и координация / Выберите подпрограмму = Канцелярия Специального представителя Генерального секретаря по вопросу о детях и вооруженных конфликтах",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter Выберите раздел бюджета = 2: Дела Генеральной Ассамблеи и Экономического и Социального Совета",
+        "count": 16,
+        "options": 36,
+        "selected": "Дела Генеральной Ассамблеи и Экономического и Социального Совета"
+      },
+      {
+        "step": "filter Выберите раздел бюджета = 2: Дела Генеральной Ассамблеи и Экономического и Социального Совета / Выберите подпрограмму = Дела Генеральной Ассамблеи и Экономического и Социального Совета",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "year toggle 1 off",
+        "count": 618
+      },
+      {
+        "step": "year toggle 1 on",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 off",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 on",
+        "count": 838
+      },
+      {
+        "step": "result category typed 'a'",
+        "count": 838,
+        "suggestions": 0
+      },
+      {
+        "step": "map zoom in",
+        "count": 838,
+        "scale": 2
+      },
+      {
+        "step": "map zoom out",
+        "count": 838,
+        "scale": 1
+      },
+      {
+        "step": "map click on largest country 1",
+        "count": 466
+      },
+      {
+        "step": "map click on largest country 2",
+        "count": 428
+      },
+      {
+        "step": "map click on largest country 3",
+        "count": 457
+      }
+    ],
+    "/CHN": [
+      {
+        "step": "initial",
+        "count": 838,
+        "figures": 1676,
+        "loaded": 336
+      },
+      {
+        "step": "filter 选定实体 = 业务支助部",
+        "count": 28,
+        "options": 59,
+        "selected": "业务支助部"
+      },
+      {
+        "step": "filter 选定实体 = 亚洲及太平洋经济社会委员会",
+        "count": 52,
+        "options": 59,
+        "selected": "亚洲及太平洋经济社会委员会"
+      },
+      {
+        "step": "filter 选定优先事项 = 促进人权",
+        "count": 44,
+        "options": 9,
+        "selected": "促进人权"
+      },
+      {
+        "step": "filter 选定优先事项 = 促进司法和国际法",
+        "count": 32,
+        "options": 9,
+        "selected": "促进司法和国际法"
+      },
+      {
+        "step": "filter 选定受益人 = 青年",
+        "count": 38,
+        "options": 12,
+        "selected": "青年"
+      },
+      {
+        "step": "filter 选定受益人 = 难民、少数群体和其他弱势群体",
+        "count": 132,
+        "options": 12,
+        "selected": "难民、少数群体和其他弱势群体"
+      },
+      {
+        "step": "filter 选择预算分款 = 1: 通盘决策、领导和协调",
+        "count": 49,
+        "options": 36,
+        "selected": "通盘决策、领导和协调"
+      },
+      {
+        "step": "filter 选择预算分款 = 1: 通盘决策、领导和协调 / 选择次级方案 = 负责儿童与武装冲突问题秘书长特别代表办公室",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter 选择预算分款 = 2: 大会和经济及社会理事会事务和会议管理",
+        "count": 16,
+        "options": 36,
+        "selected": "大会和经济及社会理事会事务和会议管理"
+      },
+      {
+        "step": "filter 选择预算分款 = 2: 大会和经济及社会理事会事务和会议管理 / 选择次级方案 = 大会和经济及社会理事会事务和会议管理",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "year toggle 1 off",
+        "count": 618
+      },
+      {
+        "step": "year toggle 1 on",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 off",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 on",
+        "count": 838
+      },
+      {
+        "step": "result category typed 'a'",
+        "count": 838,
+        "suggestions": 0
+      },
+      {
+        "step": "map zoom in",
+        "count": 838,
+        "scale": 2
+      },
+      {
+        "step": "map zoom out",
+        "count": 838,
+        "scale": 1
+      },
+      {
+        "step": "map click on largest country 1",
+        "count": 466
+      },
+      {
+        "step": "map click on largest country 2",
+        "count": 428
+      },
+      {
+        "step": "map click on largest country 3",
+        "count": 457
+      }
+    ],
+    "/ARB": [
+      {
+        "step": "initial",
+        "count": 838,
+        "figures": 1676,
+        "loaded": 306
+      },
+      {
+        "step": "filter يرجى تحديد الكيان = مكتب الممثلة الخاصة للأمين العام المعنية بالأطفال والنزاع المسلح",
+        "count": 4,
+        "options": 59,
+        "selected": "مكتب الممثلة الخاصة للأمين العام المعنية بالأطفال والنزاع المسلح"
+      },
+      {
+        "step": "filter يرجى تحديد الكيان = مكتب الممثلة الخاصة للأمين العام المعنية بالعنف الجنسي في حالات النزاع",
+        "count": 4,
+        "options": 59,
+        "selected": "مكتب الممثلة الخاصة للأمين العام المعنية بالعنف الجنسي في حالات النزاع"
+      },
+      {
+        "step": "filter يرجى تحديد الأولوية = تعزيز حقوق الإنسان",
+        "count": 44,
+        "options": 9,
+        "selected": "تعزيز حقوق الإنسان"
+      },
+      {
+        "step": "filter يرجى تحديد الأولوية = تعزيز العدالة والقانون الدولي",
+        "count": 32,
+        "options": 9,
+        "selected": "تعزيز العدالة والقانون الدولي"
+      },
+      {
+        "step": "filter يرجى اختيار الجهة المستفيدة = الشباب",
+        "count": 38,
+        "options": 12,
+        "selected": "الشباب"
+      },
+      {
+        "step": "filter يرجى اختيار الجهة المستفيدة = اللاجئون والأقليات والفئات الضعيفة الأخرى",
+        "count": 132,
+        "options": 12,
+        "selected": "اللاجئون والأقليات والفئات الضعيفة الأخرى"
+      },
+      {
+        "step": "filter حدد باب الميزانية = 1: تقرير السياسات والتوجيه والتنسيق عموما",
+        "count": 49,
+        "options": 36,
+        "selected": "تقرير السياسات والتوجيه والتنسيق عموما"
+      },
+      {
+        "step": "filter حدد باب الميزانية = 1: تقرير السياسات والتوجيه والتنسيق عموما / حدد البرنامج الفرعي = مكتب الممثلة الخاصة للأمين العام المعنية بالأطفال والنزاع المسلح",
+        "count": 4,
+        "options": 13
+      },
+      {
+        "step": "filter حدد باب الميزانية = 2: شؤون الجمعية العامة والمجلس الاقتصادي والاجتماعي وإدارة المؤتمرات",
+        "count": 16,
+        "options": 36,
+        "selected": "شؤون الجمعية العامة والمجلس الاقتصادي والاجتماعي وإدارة المؤتمرات"
+      },
+      {
+        "step": "filter حدد باب الميزانية = 2: شؤون الجمعية العامة والمجلس الاقتصادي والاجتماعي وإدارة المؤتمرات / حدد البرنامج الفرعي = شؤون الجمعية العامة والمجلس الاقتصادي والاجتماعي",
+        "count": 4,
+        "options": 4
+      },
+      {
+        "step": "year toggle 1 off",
+        "count": 618
+      },
+      {
+        "step": "year toggle 1 on",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 off",
+        "count": 838
+      },
+      {
+        "step": "year toggle 2 on",
+        "count": 838
+      },
+      {
+        "step": "result category typed 'a'",
+        "count": 838,
+        "suggestions": 0
+      },
+      {
+        "step": "map zoom in",
+        "count": 838,
+        "scale": 2
+      },
+      {
+        "step": "map zoom out",
+        "count": 838,
+        "scale": 1
+      },
+      {
+        "step": "map click on largest country 1",
+        "count": 466
+      },
+      {
+        "step": "map click on largest country 2",
+        "count": 428
+      },
+      {
+        "step": "map click on largest country 3",
+        "count": 457
+      }
+    ]
+  }
+}

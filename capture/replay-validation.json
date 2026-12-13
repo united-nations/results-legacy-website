@@ -1,0 +1,156 @@
+{
+  "checkedAt": "2026-12-13T15:24:41.621Z",
+  "externalNetworkBlocked": true,
+  "archiveIndexSha256": "d9649fe6fd1df0bd6e10df3cabce5d7aac038485d4a0bfdf80ec68bbd40186d5",
+  "parts": [
+    {
+      "name": "app.wacz",
+      "hash": "sha256:657a47dc103234ceb32499d7053e03881ff00262e80f5a80cf42073fefdcf011"
+    },
+    {
+      "name": "figures-01.wacz",
+      "hash": "sha256:11fce9989d032be638b12caea537419ce979da28701de984fd14dc8f0464e204"
+    },
+    {
+      "name": "figures-02.wacz",
+      "hash": "sha256:e3cc5533a8ae112e39400edb3118106ac44b039272eee091513372cdc0de4dc2"
+    },
+    {
+      "name": "figures-03.wacz",
+      "hash": "sha256:389d6f512aa667073997cab412cdab4e68ef9d07dfd2cc337b65d7ef6acb946e"
+    },
+    {
+      "name": "figures-04.wacz",
+      "hash": "sha256:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5"
+    }
+  ],
+  "blocked": [],
+  "errors": [],
+  "unexpectedFailures": [],
+  "unexpectedHttpErrors": [],
+  "failures": [],
+  "httpErrors": [
+    {
+      "route": "/",
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-837f7880249b?all=1",
+      "status": 404
+    },
+    {
+      "route": "/ENG",
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-837f7880249b?all=1",
+      "status": 404
+    },
+    {
+      "route": "/FRE",
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-837f7880249b?all=1",
+      "status": 404
+    },
+    {
+      "route": "/ESP",
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-837f7880249b?all=1",
+      "status": 404
+    },
+    {
+      "route": "/RUS",
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-837f7880249b?all=1",
+      "status": 404
+    },
+    {
+      "route": "/CHN",
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-837f7880249b?all=1",
+      "status": 404
+    },
+    {
+      "route": "/ARB",
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-837f7880249b?all=1",
+      "status": 404
+    }
+  ],
+  "summaries": [
+    {
+      "route": "/",
+      "frame": "http://127.0.0.1:8777/replay/w/id-837f7880249b/:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5/20261213125248mp_/https://results.un.org/",
+      "count": 838,
+      "figures": {
+        "total": 1676,
+        "loaded": 1676,
+        "unique": 838,
+        "notLoaded": []
+      }
+    },
+    {
+      "route": "/ENG",
+      "frame": "http://127.0.0.1:8777/replay/w/id-837f7880249b/:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5/20261213125311mp_/https://results.un.org/ENG",
+      "count": 838,
+      "figures": {
+        "total": 1676,
+        "loaded": 1676,
+        "unique": 838,
+        "notLoaded": []
+      }
+    },
+    {
+      "route": "/FRE",
+      "frame": "http://127.0.0.1:8777/replay/w/id-837f7880249b/:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5/20261213125334mp_/https://results.un.org/FRE",
+      "count": 838,
+      "figures": {
+        "total": 1676,
+        "loaded": 1676,
+        "unique": 838,
+        "notLoaded": []
+      }
+    },
+    {
+      "route": "/ESP",
+      "frame": "http://127.0.0.1:8777/replay/w/id-837f7880249b/:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5/20261213125357mp_/https://results.un.org/ESP",
+      "count": 838,
+      "figures": {
+        "total": 1676,
+        "loaded": 1676,
+        "unique": 838,
+        "notLoaded": []
+      }
+    },
+    {
+      "route": "/RUS",
+      "frame": "http://127.0.0.1:8777/replay/w/id-837f7880249b/:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5/20261213125422mp_/https://results.un.org/RUS",
+      "count": 838,
+      "figures": {
+        "total": 1676,
+        "loaded": 1676,
+        "unique": 838,
+        "notLoaded": []
+      }
+    },
+    {
+      "route": "/CHN",
+      "frame": "http://127.0.0.1:8777/replay/w/id-837f7880249b/:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5/20261213125448mp_/https://results.un.org/CHN",
+      "count": 838,
+      "figures": {
+        "total": 1676,
+        "loaded": 1676,
+        "unique": 838,
+        "notLoaded": []
+      }
+    },
+    {
+      "route": "/ARB",
+      "frame": "http://127.0.0.1:8777/replay/w/id-837f7880249b/:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5/20261213125511mp_/https://results.un.org/ARB",
+      "count": 838,
+      "figures": {
+        "total": 1676,
+        "loaded": 1676,
+        "unique": 838,
+        "notLoaded": []
+      }
+    }
+  ],
+  "interactionSteps": {
+    "/ENG": 343,
+    "/FRE": 21,
+    "/ESP": 21,
+    "/RUS": 21,
+    "/CHN": 21,
+    "/ARB": 21
+  }
+}

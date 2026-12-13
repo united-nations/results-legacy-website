@@ -1,0 +1,32 @@
+{
+  "parts": [
+    {
+      "name": "app.wacz",
+      "bytes": 8243741,
+      "hash": "sha256:657a47dc103234ceb32499d7053e03881ff00262e80f5a80cf42073fefdcf011"
+    },
+    {
+      "name": "figures-01.wacz",
+      "bytes": 89430860,
+      "hash": "sha256:11fce9989d032be638b12caea537419ce979da28701de984fd14dc8f0464e204"
+    },
+    {
+      "name": "figures-02.wacz",
+      "bytes": 89388101,
+      "hash": "sha256:e3cc5533a8ae112e39400edb3118106ac44b039272eee091513372cdc0de4dc2"
+    },
+    {
+      "name": "figures-03.wacz",
+      "bytes": 89388432,
+      "hash": "sha256:389d6f512aa667073997cab412cdab4e68ef9d07dfd2cc337b65d7ef6acb946e"
+    },
+    {
+      "name": "figures-04.wacz",
+      "bytes": 24531733,
+      "hash": "sha256:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5"
+    }
+  ],
+  "uniqueSuccessfulBodiesVerified": 5087,
+  "referencedFiguresVerified": 5028,
+  "missing": []
+}

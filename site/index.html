@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme Budget Results Dashboard — archived website</title>
+<style>
+html,body { margin:0; height:100%; font-family:Arial,sans-serif; }
+body { display:flex; flex-direction:column; }
+header { padding:12px 18px; background:#f3f8fc; border-bottom:3px solid #009edb; font-size:14px; line-height:1.5; }
+header a { color:#005a85; }
+replay-web-page { display:block; flex:1; min-height:0; }
+</style>
+<script defer src="vendor/replaywebpage/ui.js"></script>
+</head>
+<body>
+<header><strong>Archived Programme Budget Results Dashboard</strong> · results.un.org, December 2026 capture. Figures and content reflect the previous website (proposed programme budget for 2027).
+<a href="https://github.com/united-nations/results-legacy-website">Archive files and method</a></header>
+<div id="archive"></div>
+<script>
+// Set the initial URL before connecting the component. Changing it after
+// connection can race the default homepage load on a fresh service worker.
+let initialUrl = "https://results.un.org/";
+try {
+  const requested = new URL(new URLSearchParams(location.search).get("url"));
+  if (requested.origin === "https://results.un.org") initialUrl = requested.href;
+} catch { /* Use the archived homepage when no valid initial URL was supplied. */ }
+const replay = document.createElement("replay-web-page");
+// archive.json lists several WACZ parts (each under GitHub's 100 MB file limit).
+for (const [name, value] of Object.entries({
+  source: new URL("archive.json", location.href).href, url: initialUrl, replayBase: "replay/",
+  embed: "default", deepLink: ""
+})) replay.setAttribute(name, value);
+document.getElementById("archive").replaceWith(replay);
+</script>
+<noscript>This archive runs the original interactive dashboard and requires JavaScript. The WACZ files in site/archive/ also open in compatible replay applications.</noscript>
+</body>
+</html>

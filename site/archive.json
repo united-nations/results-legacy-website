@@ -1,0 +1,36 @@
+{
+  "profile": "multi-wacz-package",
+  "title": "results.un.org \u2014 archived December 2026",
+  "resources": [
+    {
+      "name": "app.wacz",
+      "path": "archive/app.wacz",
+      "hash": "sha256:657a47dc103234ceb32499d7053e03881ff00262e80f5a80cf42073fefdcf011",
+      "bytes": 8243741
+    },
+    {
+      "name": "figures-01.wacz",
+      "path": "archive/figures-01.wacz",
+      "hash": "sha256:11fce9989d032be638b12caea537419ce979da28701de984fd14dc8f0464e204",
+      "bytes": 89430860
+    },
+    {
+      "name": "figures-02.wacz",
+      "path": "archive/figures-02.wacz",
+      "hash": "sha256:e3cc5533a8ae112e39400edb3118106ac44b039272eee091513372cdc0de4dc2",
+      "bytes": 89388101
+    },
+    {
+      "name": "figures-03.wacz",
+      "path": "archive/figures-03.wacz",
+      "hash": "sha256:389d6f512aa667073997cab412cdab4e68ef9d07dfd2cc337b65d7ef6acb946e",
+      "bytes": 89388432
+    },
+    {
+      "name": "figures-04.wacz",
+      "path": "archive/figures-04.wacz",
+      "hash": "sha256:1421bf9f10098b48146efb0dbb7686e14ecab91b3a3dc03f59af2a635d8fcbf5",
+      "bytes": 24531733
+    }
+  ]
+}

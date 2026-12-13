@@ -1,0 +1,4 @@
+# Preserve archive and third-party bytes exactly.
+site/vendor/** -whitespace -text
+site/replay/** -whitespace -text
+site/archive/*.wacz -text

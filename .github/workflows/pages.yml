@@ -1,0 +1,50 @@
+name: Deploy archived website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify the archive parts against site/archive.json
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, zipfile
+          from pathlib import Path
+          index = json.loads(Path('site/archive.json').read_text())
+          assert index['profile'] == 'multi-wacz-package'
+          for part in index['resources']:
+              path = Path('site') / part['path']
+              data = path.read_bytes()
+              assert len(data) == part['bytes'], path
+              assert 'sha256:' + hashlib.sha256(data).hexdigest() == part['hash'], path
+              with zipfile.ZipFile(path) as archive:
+                  assert archive.testzip() is None, path
+          print(f"{len(index['resources'])} parts verified")
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

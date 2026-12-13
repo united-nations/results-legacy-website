@@ -1,0 +1,12 @@
+{
+  "package": "replaywebpage",
+  "version": "2.5.4",
+  "source": "https://registry.npmjs.org/replaywebpage/-/replaywebpage-2.5.4.tgz",
+  "sha256": "96bf4742b33b9016d1800cf69de06102a004edad070e03a5069dfa076c2569f8",
+  "files": {
+    "ui.js": "64fac9def9f38da26192d739e2b035b6a440f11ac1155606f7962dd98a5b1685",
+    "sw.js": "92babd075286f3767c5655d9ff4744e2d7556e3a5b4765ea942a4584327d0601",
+    "LICENSE": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+    "package.json": "589053607991324b14f48b0c4270b6ea4165309b1efb26b9da2446dcdc2c75a3"
+  }
+}
