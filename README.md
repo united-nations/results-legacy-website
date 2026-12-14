@@ -18,8 +18,10 @@ The archive contains:
 - the third-party CSS, JavaScript and fonts that the page loads (Bootstrap, jQuery,
   Popper, Font Awesome, Boxicons, Feather icons, Google Fonts).
 
-Result titles link to the programme budget documents on documents.un.org. These
-are outbound links: the documents are not part of this archive.
+Result titles link to the programme budget documents on documents.un.org, and
+the footer links to un.org and social media. These pages are not part of this
+archive. `site/index.html` opens them live in a new tab, so they do not show the
+viewer's "not archived" page. Links within results.un.org stay in the archive.
 
 ## View the archive
 
@@ -51,12 +53,18 @@ files. The complete archive is about 290 MB, so it is split into WACZ parts:
 The viewer loads `archive.json` and replays all parts as one collection. Each part
 is a valid WACZ file and also opens alone in other Webrecorder tools.
 
+The complete archive is also available as one file, `results-un-org.wacz` (the
+"Download complete archive" link in the viewer header). `scripts/build-download.py`
+joins the WARC files of all parts into it, with the page list of the app part,
+and checks that it indexes as many records as the parts together. The deploy
+workflow builds it, so it is not in the repository.
+
 ## Deploy
 
 The `Deploy archived website` GitHub Actions workflow publishes `site/` to GitHub
 Pages after a change to `site/` on `main`, or through a manual run. Before it
 deploys, it checks the size, SHA-256 and zip integrity of each part against
-`site/archive.json`. Pages must use **GitHub Actions** as its publishing source.
+`site/archive.json`, then builds `site/results-un-org.wacz` (needs `wacz==0.6.0`). Pages must use **GitHub Actions** as its publishing source.
 
 To host it elsewhere, publish the contents of `site/` as static files with the
 same directory structure, over HTTPS (browsers allow plain HTTP only on
@@ -133,7 +141,9 @@ The result count is read until two reads agree, because the list re-renders
 after a filter. Each step records the result count (and the selected label, number of options or
 map scale). The test requires exactly the same values as the live run in
 `capture/live-interactions.json`, with no uncaught JavaScript errors and no
-external requests. Reports:
+external requests. On `/ENG` it also clicks a documents.un.org link and a footer
+link: each must open the live address in a new tab (the request is recorded as
+outbound and blocked), and the archived dashboard must stay unchanged. Reports:
 
 - `capture/pages.json`: what the browser capture loaded per route.
 - `capture/build-manifest.json`: response counts and the parts.

@@ -14,8 +14,8 @@ replay-web-page { display:block; flex:1; min-height:0; }
 <script defer src="vendor/replaywebpage/ui.js"></script>
 </head>
 <body>
-<header><strong>Archived Programme Budget Results Dashboard</strong> · results.un.org, December 2026 capture. Figures and content reflect the previous website (proposed programme budget for 2027).
-<a href="https://github.com/united-nations/results-legacy-website">Archive files and method</a></header>
+<header><strong>Archived Programme Budget Results Dashboard</strong> · December 2026 capture. Figures and content reflect the previous website.
+<a href="results-un-org.wacz" download>Download complete archive</a></header>
 <div id="archive"></div>
 <script>
 // Set the initial URL before connecting the component. Changing it after
@@ -32,7 +32,54 @@ for (const [name, value] of Object.entries({
   embed: "default", deepLink: ""
 })) replay.setAttribute(name, value);
 document.getElementById("archive").replaceWith(replay);
+
+// Links to other websites (documents.un.org, un.org, social media) are not in
+// the archive. Open them live in a new tab instead of the "not archived" page.
+// The replayed page has the same origin as this page, so a capture-phase click
+// listener goes on each replayed results.un.org document as it loads.
+const ARCHIVED_ORIGIN = "https://results.un.org";
+function liveUrl(href) {
+  // The replay system rewrites some links to replay/w/<collection>/<timestamp>mp_/<original URL>.
+  const original = href.match(/\/replay\/w\/.*?\/(https?:\/\/.*)$/)?.[1] ?? href;
+  try {
+    const url = new URL(original);
+    return /^https?:$/.test(url.protocol) && url.origin !== ARCHIVED_ORIGIN ? url.href : null;
+  } catch { return null; }
+}
+function openLive(event) {
+  if (event.type === "auxclick" && event.button !== 1) return;
+  const link = event.target.closest?.("a[href]");
+  const url = link && liveUrl(link.href);
+  if (!url) return;
+  event.preventDefault();
+  window.open(url, "_blank", "noopener");
+}
+// The viewer keeps its frames in shadow DOM, which window.frames does not list.
+function iframesIn(root) {
+  const found = [...root.querySelectorAll("iframe")];
+  for (const el of root.querySelectorAll("*")) if (el.shadowRoot) found.push(...iframesIn(el.shadowRoot));
+  return found;
+}
+function watchFrames(doc) {
+  for (const iframe of iframesIn(doc)) {
+    // contentDocument is null for a frame of another origin.
+    const child = iframe.contentDocument;
+    if (!child) continue;
+    // In a replayed page, document.URL gives the original address. The replayed
+    // page has many elements and no frames of interest: do not walk into it.
+    if (child.URL.startsWith(ARCHIVED_ORIGIN + "/")) {
+      if (!child.__liveLinks) {
+        child.__liveLinks = true;
+        child.addEventListener("click", openLive, true);
+        child.addEventListener("auxclick", openLive, true);
+      }
+      continue;
+    }
+    watchFrames(child);
+  }
+}
+setInterval(() => watchFrames(document), 300);
 </script>
-<noscript>This archive runs the original interactive dashboard and requires JavaScript. The WACZ files in site/archive/ also open in compatible replay applications.</noscript>
+<noscript>This archive runs the original interactive dashboard and requires JavaScript. Download the complete archive (<a href="results-un-org.wacz">results-un-org.wacz</a>) for use with a compatible replay application.</noscript>
 </body>
 </html>

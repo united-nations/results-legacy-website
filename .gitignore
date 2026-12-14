@@ -6,3 +6,5 @@ __pycache__/
 # The WACZ parts in site/ contain every captured response.
 capture/raw
 capture/raw/
+# Built by scripts/build-download.py at deploy time (over 100 MB).
+site/results-un-org.wacz

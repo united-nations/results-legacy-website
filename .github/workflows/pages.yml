@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'site/**'
+      - 'scripts/build-download.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -41,6 +42,10 @@ jobs:
                   assert archive.testzip() is None, path
           print(f"{len(index['resources'])} parts verified")
           PY
+      - name: Build the complete archive download (site/results-un-org.wacz)
+        run: |
+          python3 -m pip install --quiet wacz==0.6.0
+          python3 -W ignore scripts/build-download.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
