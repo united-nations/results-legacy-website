@@ -2,7 +2,7 @@
 name = "results-un-org-archive"
 version = "0.1.0"
 description = "Capture and self-host the legacy Programme Budget Results Dashboard (results.un.org)"
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 dependencies = ["wacz==0.6.0", "warcio==1.8.2"]
 
 [tool.uv]
