@@ -43,9 +43,12 @@ jobs:
           print(f"{len(index['resources'])} parts verified")
           PY
       - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: latest-known
+          require-checksums: true
       - name: Build the complete archive download (site/results-un-org.wacz)
         run: |
-          uv run --frozen python -W ignore scripts/build-download.py
+          uv run --locked python -W ignore scripts/build-download.py
       - uses: actions/configure-pages@v5.0.0
       - uses: actions/upload-pages-artifact@v4.0.0
         with:
