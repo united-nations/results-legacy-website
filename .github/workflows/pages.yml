@@ -42,10 +42,10 @@ jobs:
                   assert archive.testzip() is None, path
           print(f"{len(index['resources'])} parts verified")
           PY
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Build the complete archive download (site/results-un-org.wacz)
         run: |
-          python3 -m pip install --quiet wacz==0.6.0
-          python3 -W ignore scripts/build-download.py
+          uv run --frozen python -W ignore scripts/build-download.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
