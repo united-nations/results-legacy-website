@@ -25,7 +25,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6.1.0
       - name: Verify the archive parts against site/archive.json
         run: |
           python3 - <<'PY'
@@ -46,10 +46,10 @@ jobs:
       - name: Build the complete archive download (site/results-un-org.wacz)
         run: |
           uv run --frozen python -W ignore scripts/build-download.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@v5.0.0
+      - uses: actions/upload-pages-artifact@v4.0.0
         with:
           path: site
       - name: Deploy GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v4.0.5
